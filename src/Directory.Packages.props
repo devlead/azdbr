@@ -17,7 +17,7 @@
     <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="NSubstitute" Version="6.2.0" />
-    <PackageVersion Include="Spectre.Console" Version="0.57.2" />
+    <PackageVersion Include="Spectre.Console" Version="0.58.0" />
     <PackageVersion Include="Spectre.Console.Testing" Version="0.58.0" />
     <PackageVersion Include="TUnit" Version="1.96.0" />
     <PackageVersion Include="Verify.TUnit" Version="33.9.4" />
